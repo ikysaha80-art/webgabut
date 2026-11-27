@@ -10,7 +10,6 @@
 
 **webgabut** adalah proyek web yang dibuat untuk mengisi waktu luang dengan hal-hal seru dan tidak penting. Cocok untuk kamu yang lagi bosan dan butuh hiburan singkat.
 
-> ✏️ *Ganti deskripsi ini dengan penjelasan fitur utama webgabut kamu.*
 
 ## ✨ Fitur
 
@@ -23,10 +22,8 @@
 
 ## 🖼️ Preview
 
-<!-- Tambahkan screenshot di sini -->
-![Preview](./screenshots/preview.png)
+- deploy sendiri sono
 
-Demo langsung: [https://webgabut.example.com](https://webgabut.example.com)
 
 ## 🛠️ Teknologi
 
@@ -88,9 +85,9 @@ Kontribusi sangat diterima!
 
 Dirilis di bawah lisensi [MIT](LICENSE).
 
-## 😴 Tentang Pemilik (yang Pemalas)
+## 😴 Tentang Pemilik
 
-Project ini dibuat oleh seorang developer yang **sangat pemalas**. Beberapa fakta penting tentang beliau:
+Project ini dibuat oleh seorang developer yang **pemalas akut**. Beberapa fakta penting tentang beliau:
 
 - 🛌 Lebih rajin rebahan daripada nge-commit
 - ⏰ Deadline dianggap sebagai saran, bukan aturan
@@ -103,11 +100,7 @@ Jadi kalau update project ini lama, harap maklum. Pemiliknya sedang istirahat da
 
 ## 👤 Kontak
 
-Dibuat dengan ☕ dan rasa gabut oleh **Nama Kamu**
-
-- GitHub: [@username](https://github.com/username)
-- Email: email@example.com
-
+Dibuat dengan ☕ dan rasa gabut oleh **RyukiShinji**
 ---
 
 ⭐ Kalau project ini menghibur, jangan lupa kasih bintang!
