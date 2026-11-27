@@ -31,7 +31,7 @@ Demo langsung: [https://webgabut.example.com](https://webgabut.example.com)
 ## 🛠️ Teknologi
 
 - HTML5, CSS3, JavaScript
-- *(Tambahkan framework/library lain, misalnya React, Tailwind, Node.js, dll.)*
+- Bootsrap (kalo ga malas belajar)
 
 ## 🚀 Instalasi
 
