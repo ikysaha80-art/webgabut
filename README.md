@@ -18,7 +18,7 @@
 - 📱 Tampilan responsif (desktop & mobile)
 - ⚡ Ringan dan cepat dimuat
 
-> ✏️ *Sesuaikan daftar fitur dengan yang benar-benar ada di project.*
+
 
 ## 🖼️ Preview
 
