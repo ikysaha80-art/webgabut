@@ -28,7 +28,7 @@
 ## 🛠️ Teknologi
 
 - HTML5, CSS3, JavaScript
-- Bootsrap (kalo ga malas belajar)
+- Bootstrap (kalo ga malas belajar)
 
 ## 🚀 Instalasi
 
