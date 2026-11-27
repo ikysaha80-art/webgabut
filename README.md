@@ -98,7 +98,6 @@ Project ini dibuat oleh seorang developer yang **pemalas akut**. Beberapa fakta 
 
 Jadi kalau update project ini lama, harap maklum. Pemiliknya sedang istirahat dari istirahatnya. Kalau mau mempercepat perkembangan, silakan kirim Pull Request, karena pemiliknya terlalu malas untuk mengerjakannya sendiri. 🙏
 
-## 👤 Kontak
 
 Dibuat dengan ☕ dan rasa gabut oleh **RyukiShinji**
 ---
